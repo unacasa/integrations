@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "unacasa"
+version = "0.1.0"
+description = "Client for the unacasa API: the public data of every building, home and plot of Spain"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [{name = "unacasa (Netamo Systems SL)", email = "hola@unacasa.es"}]
+urls = {Homepage = "https://unacasa.es/developers/en/", Repository = "https://github.com/unacasa/integrations"}
+classifiers = ["Programming Language :: Python :: 3", "License :: OSI Approved :: MIT License", "Topic :: Scientific/Engineering :: GIS"]
+
+[tool.setuptools]
+packages = ["unacasa"]

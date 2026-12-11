@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "unacasa": {
+      "type": "http",
+      "url": "https://mcp.unacasa.es/mcp"
+    }
+  }
+}

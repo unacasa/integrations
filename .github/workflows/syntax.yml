@@ -1,0 +1,16 @@
+name: syntax
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m compileall -q clients/python examples/python gis/geopandas tests
+      - run: python -c "import json,glob; [json.load(open(f)) for f in glob.glob('mcp/**/*.json', recursive=True) + ['openapi/openapi.json']]"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - run: cd clients/typescript && npm install --no-audit --no-fund && npm run check
