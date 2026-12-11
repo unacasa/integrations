@@ -4,7 +4,9 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      # a plain clone instead of actions/checkout: this repository uses the SHA-256 object format, which the checkout
+      # action cannot resolve ("couldn't find remote ref <64 hex>"); git itself takes the format from the server
+      - run: git clone --depth 1 --branch "${GITHUB_REF_NAME}" "https://github.com/${GITHUB_REPOSITORY}.git" .
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
