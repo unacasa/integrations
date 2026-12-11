@@ -13,4 +13,6 @@ jobs:
           python-version: "3.12"
       - run: python -m unittest tests/test_api_contract.py -v
         env:
-          UNACASA_TOKEN: ${{ secrets.UNACASA_TOKEN }}
+          # an API key of the unacasa account (scope unacasa.read); the client exchanges it for a short-lived token on each run
+          UNACASA_CLIENT_ID: ${{ secrets.UNACASA_CLIENT_ID }}
+          UNACASA_CLIENT_SECRET: ${{ secrets.UNACASA_CLIENT_SECRET }}
