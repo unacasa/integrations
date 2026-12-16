@@ -15,6 +15,10 @@ jobs:
           python-version: "3.12"
       - run: python -m unittest tests/test_api_contract.py -v
         env:
-          # an API key of the unacasa account (scope unacasa.read); the client exchanges it for a short-lived token on each run
+          # an API key of the unacasa account with the scopes unacasa.read and unacasa.valuation; the client exchanges it for a
+          # short-lived token on each run. The summary of /search (test_search_near) needs unacasa.valuation when the caller
+          # has a token: a key with unacasa.read alone gets 403 insufficient_scope there. The scopes of a key are set when
+          # the key is made, so a key without unacasa.valuation gets no token for this list.
           UNACASA_CLIENT_ID: ${{ secrets.UNACASA_CLIENT_ID }}
           UNACASA_CLIENT_SECRET: ${{ secrets.UNACASA_CLIENT_SECRET }}
+          UNACASA_SCOPES: unacasa.read,unacasa.valuation
