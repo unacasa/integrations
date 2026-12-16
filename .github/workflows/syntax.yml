@@ -11,7 +11,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: python -m compileall -q clients/python examples/python gis/geopandas tests
-      - run: python -c "import json,glob; [json.load(open(f)) for f in glob.glob('mcp/**/*.json', recursive=True) + ['openapi/openapi.json']]"
+      - run: python -c "import json,glob; [json.load(open(f)) for f in glob.glob('mcp/**/*.json', recursive=True) + ['openapi/openapi.json', '.claude-plugin/marketplace.json', 'plugins/unacasa/.claude-plugin/plugin.json', 'plugins/unacasa/.mcp.json']]"
       - uses: actions/setup-node@v4
         with:
           node-version: "20"

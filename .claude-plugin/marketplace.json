@@ -1,0 +1,15 @@
+{
+  "name": "unacasa",
+  "owner": {
+    "name": "Netamo Systems SL",
+    "url": "https://unacasa.es"
+  },
+  "description": "The plugin of unacasa.es: real estate data of Spain for Claude.",
+  "plugins": [
+    {
+      "name": "unacasa",
+      "source": "./plugins/unacasa",
+      "description": "Facts, area figures and estimated sale and rent values for the homes, buildings, plots, streets and areas of Spain. Each figure names its source."
+    }
+  ]
+}

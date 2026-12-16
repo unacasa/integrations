@@ -1,0 +1,15 @@
+{
+  "name": "unacasa",
+  "displayName": "unacasa.es: real estate data of Spain",
+  "version": "1.0.0",
+  "description": "Facts, area figures and estimated sale and rent values for the homes, buildings, plots, streets and areas of Spain. Each figure names its source.",
+  "author": {
+    "name": "Netamo Systems SL",
+    "url": "https://unacasa.es"
+  },
+  "homepage": "https://unacasa.es/developers/en/",
+  "privacyPolicyUrl": "https://unacasa.es/privacidad/en/",
+  "repository": "https://github.com/unacasa/integrations",
+  "license": "MIT",
+  "keywords": ["real-estate", "spain", "property", "cadastre", "valuation", "open-data"]
+}

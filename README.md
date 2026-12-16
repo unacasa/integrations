@@ -17,12 +17,24 @@ The data: cadastral facts, building characteristics, estimated sale values and r
 | [`clients/python`](clients/python) | Python client, standard library only, with token handling and paging |
 | [`clients/typescript`](clients/typescript) | TypeScript client on `fetch`, typed answers |
 | [`mcp`](mcp) | MCP configurations for Claude, Claude Code, Cursor, VS Code, Windsurf, ChatGPT and stdio-only clients |
+| [`plugins/unacasa`](plugins/unacasa) | The Claude plugin: the MCP server and a skill with the method to use its tools, in one install |
 | [`AGENTS.md`](AGENTS.md), [`skills`](skills) | Instructions for coding agents and assistants: identifiers, routes, quota, pitfalls, workflows |
 | [`gis`](gis) | QGIS script, MapLibre page, GeoPandas example, PostGIS load of the research data |
 | [`examples`](examples) | Working scripts: value a list of addresses, the homes of a street with their energy class, flood exposure of a municipality |
 | [`tests`](tests) | Contract tests against the live API (5 anonymous calls per run) |
 | [`openapi`](openapi) | A copy of the OpenAPI description with its retrieval date |
 | [`data`](data) | The open CSV data of the flood exposure study, with its licence and citation |
+
+## The Claude plugin
+
+This repository is also a plugin marketplace for Claude Code. Two commands install the MCP server and the skill:
+
+```
+claude plugin marketplace add unacasa/integrations
+claude plugin install unacasa@unacasa
+```
+
+Then ask a question about a Spanish address, or start the skill with `/unacasa:property-data`. The plugin has no code of its own: it holds the address of the MCP server and one instruction file. See [`plugins/unacasa`](plugins/unacasa).
 
 ## The service in one minute
 

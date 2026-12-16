@@ -19,7 +19,7 @@ A task needs facts about a place in Spain: a building or a home (year, surface, 
 
 ## With an MCP client
 
-Add `https://mcp.unacasa.es/mcp`. Tools: `find_parcel`, `find_place`, `get_parcel_facts`, `get_unit_facts`, `get_place_facts`, `get_valuation`, `get_climate`, `get_soil`, `list_fields`, `search_fields`, `search`. The same rules apply: resolve first, select fields, read `status`, cite.
+Add `https://mcp.unacasa.es/mcp`. Tools: `find_parcel`, `check_ref`, `find_place`, `get_parcel_facts`, `get_unit_facts`, `get_place_facts`, `get_valuation`, `get_climate`, `get_soil`, `list_fields`, `search_fields`, `search`. The same rules apply: resolve first, select fields, read `status`, cite.
 
 ## Reference
 

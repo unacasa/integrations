@@ -77,4 +77,4 @@ Every answer carries `attribution.citation`, for example `unacasa (2026): parcel
 
 ## MCP tools
 
-`find_parcel`, `find_place`, `get_parcel_facts`, `get_unit_facts`, `get_place_facts`, `get_valuation` (needs scope `unacasa.valuation`), `get_climate`, `get_soil`, `list_fields`, `search_fields`, `search`. Each tool answer starts with `cite_as`. Configurations per client are in [`mcp/README.md`](mcp/README.md).
+`find_parcel`, `check_ref` (checks a reference: current, obsolete with its successors, or unknown), `find_place`, `get_parcel_facts`, `get_unit_facts`, `get_place_facts`, `get_valuation` (needs scope `unacasa.valuation`), `get_climate`, `get_soil`, `list_fields`, `search_fields`, `search`. Each tool answer starts with `cite_as`. For Claude, the plugin in [`plugins/unacasa`](plugins/unacasa) installs the server and a skill for these tools. Configurations per client are in [`mcp/README.md`](mcp/README.md).
