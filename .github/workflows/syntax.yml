@@ -7,12 +7,12 @@ jobs:
       # a plain clone instead of actions/checkout: this repository uses the SHA-256 object format, which the checkout
       # action cannot resolve ("couldn't find remote ref <64 hex>"); git itself takes the format from the server
       - run: git clone --depth 1 --branch "${GITHUB_REF_NAME}" "https://github.com/${GITHUB_REPOSITORY}.git" .
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
       - run: python -m compileall -q clients/python examples/python gis/geopandas tests
       - run: python -c "import json,glob; [json.load(open(f)) for f in glob.glob('mcp/**/*.json', recursive=True) + ['openapi/openapi.json', '.claude-plugin/marketplace.json', 'plugins/unacasa/.claude-plugin/plugin.json', 'plugins/unacasa/.mcp.json']]"
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: "20"
       - run: cd clients/typescript && npm install --no-audit --no-fund && npm run check

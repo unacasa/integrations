@@ -10,7 +10,7 @@ jobs:
       # a plain clone instead of actions/checkout: this repository uses the SHA-256 object format, which the checkout
       # action cannot resolve ("couldn't find remote ref <64 hex>"); git itself takes the format from the server
       - run: git clone --depth 1 --branch "${GITHUB_REF_NAME}" "https://github.com/${GITHUB_REPOSITORY}.git" .
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
       - run: python -m unittest tests/test_api_contract.py -v
