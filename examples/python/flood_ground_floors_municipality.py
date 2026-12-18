@@ -3,7 +3,7 @@ The flood exposure of a municipality: the counts of the open study data next to 
 
     python flood_ground_floors_municipality.py 46900      # INE code, or a name: python ... "Los Alcázares"
 
-Study: Amo, E. (2026). Casas, bajos y sótanos en zonas inundables de España (versión 1.1). unacasa.
+Study: Amo García, E. (2026). Casas, bajos y sótanos en zonas inundables de España (versión 1.1). unacasa.
 https://unacasa.es/investigacion/viviendas-en-planta-baja-en-zona-inundable/ — data in ../../data/flood-ground-floors.
 The page figures come from /place-facts (one counted call); the study counts come from the CSV (no call).
 """

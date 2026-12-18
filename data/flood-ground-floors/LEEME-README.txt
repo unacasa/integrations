@@ -2,11 +2,11 @@
 HOUSES, GROUND FLOORS AND BASEMENTS IN SPAIN'S FLOOD ZONES - STUDY DATA
 
 Versión / version: 1.1 (3 de diciembre de 2026 / 3 December 2026)
-Autor / author: Eduardo Amo, unacasa (ORCID https://orcid.org/0009-0005-5089-9354; https://www.linkedin.com/in/eduardoamo/)
+Autor / author: Eduardo Amo García, unacasa (ORCID https://orcid.org/0009-0005-5089-9354; https://www.linkedin.com/in/eduardoamo/)
 Artículo / article: https://unacasa.es/investigacion/viviendas-en-planta-baja-en-zona-inundable/
                     https://unacasa.es/investigacion/viviendas-en-planta-baja-en-zona-inundable/en/
 Contacto / contact: hola@unacasa.es
-Cita / citation: Amo, E. (2026). Casas, bajos y sótanos en zonas inundables de España: un análisis de exposición
+Cita / citation: Amo García, E. (2026). Casas, bajos y sótanos en zonas inundables de España: un análisis de exposición
   con datos del Catastro (versión 1.1). unacasa. https://unacasa.es/investigacion/viviendas-en-planta-baja-en-zona-inundable/
 
 ------------------------------------------------------------------------------------------------------------------------

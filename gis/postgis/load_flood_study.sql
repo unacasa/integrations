@@ -1,7 +1,7 @@
 -- The open data of the study "Houses, ground floors and basements in Spain's flood zones" (unacasa, version 1.1,
 -- 3 December 2026) in PostGIS, joined to your own municipality layer by INE code.
 -- Files: ../../data/flood-ground-floors/{espana,provincias,municipios}.csv (+ secciones.csv in the full package, see the
--- README there). Citation: Amo, E. (2026). Casas, bajos y sótanos en zonas inundables de España: un análisis de exposición
+-- README there). Citation: Amo García, E. (2026). Casas, bajos y sótanos en zonas inundables de España: un análisis de exposición
 -- con datos del Catastro (versión 1.1). unacasa. https://unacasa.es/investigacion/viviendas-en-planta-baja-en-zona-inundable/
 -- "dwellings on the ground floor or below" counts recorded floors 0 and lower plus the houses without a recorded floor
 -- (an assumption, given apart in house_nofloor_t100). The flood zone is the 100-year zone of the national mapping (SNCZI).
